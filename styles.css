@@ -12,3 +12,8 @@
 :root[lang="en"] .section-heading h2{letter-spacing:-.045em}
 :root[lang="en"] .case-details summary{line-height:1.5}
 @media(max-width:720px){.header-actions{gap:8px}.language-toggle{min-width:42px;height:32px}.theme-toggle{width:32px;height:32px}.brand{letter-spacing:.05em}}
+
+/* Contact social profiles */
+.contact-section .btn-social{background:transparent;color:#103e37;border:1px solid #2e7061}
+.contact-section .btn-social:hover{background:#0e2830;color:#eafff7;border-color:#0e2830}
+@media(max-width:480px){.social-links{align-items:stretch;flex-direction:column}.social-links .btn{width:100%;justify-content:space-between}}
